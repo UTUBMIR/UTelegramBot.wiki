@@ -30,8 +30,8 @@ this code sends "_Hello with a standart message!_" each time user sends "_/start
 void start(Bot& bot, const std::string& chatId) {
     static std::string inlineKeyboard = Bot::CreateInlineKeyboard( // create reply markup keyboard
         BOT_INLINE_BUTTONS{
-        {"yes", "no"},
-        {"maybe"}
+        {"yes", "yes", "no", "no"}, // {name, reply data}
+        {"maybe", "maybe"} // {name, reply data}
         }
     );
 
